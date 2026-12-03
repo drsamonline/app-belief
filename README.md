@@ -1,5 +1,11 @@
 # Belief
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-belief — Six mechanisms, six interactive demonstrations, and a map of how a story mutated as it was retold." width="100%">
+</p>
+<!-- visual:end -->
+
 Six mechanisms, six interactive demonstrations, and a map of how a story mutated as it was
 shared. Each demonstration asks you something **first** and only then shows a result, because
 the only way the lesson lands is if the mechanism works on you, once, in front of you.
@@ -112,4 +118,3 @@ PAGES.json                 landing = docs/index.html, app = docs/play/index.html
   the thing being mapped.
 
 ## What is not built, and why
-
