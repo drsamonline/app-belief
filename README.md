@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-belief — Six mechanisms, six interactive demonstrations, and a map of how a story mutated as it was retold." width="100%">
+  <img src="assets/readme/card.svg" alt="app-belief — Forge app — offline, single-file, no account, no telemetry." width="100%">
 </p>
 <!-- visual:end -->
 
